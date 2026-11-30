@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:57:28.742Z",
+  "generatedAt": "2026-11-30T08:28:07.456Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,34 @@
     }
   ],
   "items": [
+    {
+      "id": "pc-gamer-cc44fd76223363",
+      "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
+      "excerpt": "Is it realism or is it hard mode?",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-11-29T23:16:08.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/Lniqu8a87y9qE9LHy43r3F-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "pc-gamer-532bcdbc17b6b8",
+      "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
+      "excerpt": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-11-29T19:46:57.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/ugZRyozN4UKWz3k5EyPTAC-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
     {
       "id": "the-verge-games-e9f56cdb0030cf",
       "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
@@ -391,20 +419,6 @@
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
     },
     {
-      "id": "gamesradar-0215b8d4235a3d",
-      "title": "The latest Pocketpair-published indie has \"smashed every target,\" says Palworld lead",
-      "excerpt": "Clicky Islands came out on the heels of a certain game from Rockstar, too",
-      "url": "https://www.gamesradar.com/games/strategy/the-latest-pocketpair-published-indie-has-smashed-every-target-says-palworld-lead-whos-proud-to-have-supported-a-real-gem/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-11-27T14:50:56.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/m4mXxfivB5soifxGcm6w9d-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
       "id": "eurogamer-93e3cbc289e12d",
       "title": "If you're not using Auto Drive and Cinematic Camera in GTA 6, you're missing out on some of the best experiences in the game",
       "excerpt": "Spoilers for Chapter 1-3 of GTA 6 follow.",
@@ -442,20 +456,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-11-27T11:31:00.000Z",
       "image": "https://assetsio.gnwcdn.com/GTA-6-review-21.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "pc-gamer-c38913a401d6df",
-      "title": "Microsoft's Github posts message celebrating efforts to port PlayStation 5 version of Grand Theft Auto 6 to PC, then quickly deletes it",
-      "excerpt": "Guess who just got yelled at?",
-      "url": "https://www.pcgamer.com/games/microsofts-github-posts-message-celebrating-efforts-to-port-playstation-5-version-of-grand-theft-auto-6-to-pc-then-quickly-deletes-it/",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-11-26T22:29:06.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/fcoJMA24BgZGj8SXahRBLF-1920-80.jpg",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
