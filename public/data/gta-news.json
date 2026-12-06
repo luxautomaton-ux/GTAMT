@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:38:46.320Z",
+  "generatedAt": "2026-12-06T17:11:47.002Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,48 @@
     }
   ],
   "items": [
+    {
+      "id": "gamesradar-45e59142936f5c",
+      "title": "GTA 6 is still a \"power fantasy,\" but Rockstar also asked \"what if there's something else?\"",
+      "excerpt": "Lucia and Jason have something else on their mind",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-still-meant-to-be-a-power-fantasy-but-rockstar-also-wanted-to-give-players-an-objective-that-is-larger-than-yourself/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-06T13:41:46.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "eurogamer-ffc1c6bb2a70d9",
+      "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+      "excerpt": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America. As someone who researches historical video games and their marketing, I'm professionally fascinated with its brand, the way the studio speaks (and until recently, ver",
+      "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+      "source": "Eurogamer",
+      "sourceUrl": "https://www.eurogamer.net",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-06T12:14:50.000Z",
+      "image": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "pc-gamer-6a47e897e63e8b",
+      "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+      "excerpt": "\"You can actually call yourself on the phone. It’s very weird.\"",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-06T11:39:09.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/KAVCkMQ6m9p7Ayo6NQ3BdD-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
     {
       "id": "pc-gamer-5650a786aadc3c",
       "title": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
@@ -414,48 +456,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-02T17:32:20.000Z",
       "image": "https://assetsio.gnwcdn.com/sam-houser-rockstar-absurd-ventures.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "eurogamer-59d88fe5ae2ca6",
-      "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
-      "excerpt": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds. But there are arguably just as many thrills in seeing how Rockstar's peerlessly detailed game world, with its many overlapping systems,",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
-      "source": "Eurogamer",
-      "sourceUrl": "https://www.eurogamer.net",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-02T15:00:00.000Z",
-      "image": "https://assetsio.gnwcdn.com/Brian_Heder_01_y9CwJAd.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "eurogamer-aad9b19564f374",
-      "title": "GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad",
-      "excerpt": "Something unusual is happening in Grand Theft Auto 6. Either Rockstar has secretly added some new things to the game - perhaps in some of the recently released patches - or the developer has intentionally hidden time-specific events that are only now starting ",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
-      "source": "Eurogamer",
-      "sourceUrl": "https://www.eurogamer.net",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-02T11:38:30.000Z",
-      "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-23.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "eurogamer-a0415d5cac3b65",
-      "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
-      "excerpt": "Steam's revenue dropped in November 2026 compared to the same period the year before - the first time Valve has ever recorded a loss for the year-to-year window, Alinea Analytics has reported. The virtual storefront had an estimated income of $1.59bn last mont",
-      "url": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
-      "source": "Eurogamer",
-      "sourceUrl": "https://www.eurogamer.net",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-02T10:29:50.000Z",
-      "image": "https://assetsio.gnwcdn.com/steam-chart-down.jpg?width=690&quality=85&format=jpg&auto=webp",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
