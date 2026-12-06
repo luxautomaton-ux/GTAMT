@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:14:53.963Z",
+  "generatedAt": "2026-12-06T07:38:46.320Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -279,20 +279,6 @@
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
     },
     {
-      "id": "gamesradar-26b11219b4640b",
-      "title": "When to sell Audacity coin in GTA 6",
-      "excerpt": "The perfect moment to sell your DaCity coin in GTA 6 is during the final mission",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-audacity-coin-dacity/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-04T10:17:08.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/Fn4EMERABCD2BKY8Sun6Wa-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
       "id": "pc-gamer-6cddf10c537b99",
       "title": "How to get the Gallivanter Baller ST-D in GTA 6",
       "excerpt": "Randy's after a terrific car with a rather unfortunate name.",
@@ -456,6 +442,20 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-02T11:38:30.000Z",
       "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-23.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "eurogamer-a0415d5cac3b65",
+      "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
+      "excerpt": "Steam's revenue dropped in November 2026 compared to the same period the year before - the first time Valve has ever recorded a loss for the year-to-year window, Alinea Analytics has reported. The virtual storefront had an estimated income of $1.59bn last mont",
+      "url": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
+      "source": "Eurogamer",
+      "sourceUrl": "https://www.eurogamer.net",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-02T10:29:50.000Z",
+      "image": "https://assetsio.gnwcdn.com/steam-chart-down.jpg?width=690&quality=85&format=jpg&auto=webp",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
