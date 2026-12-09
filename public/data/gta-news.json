@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:29:11.118Z",
+  "generatedAt": "2026-12-09T11:29:04.070Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,48 @@
     }
   ],
   "items": [
+    {
+      "id": "gamesradar-6d129a487de852",
+      "title": "Where to find the coolest GTA 6 Buckingham Windsor Drop",
+      "excerpt": "There are a few GTA 6 Buckingham Windsor Drop locations, but one stands out among the rest",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-09T11:18:16.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/owSjrGHSMAzWkhcWP3s97E-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "gamesradar-82f0985d7b8f72",
+      "title": "GTA 6 is a horror game now that its spookiest unsolved mystery is beaming through car radios",
+      "excerpt": "\"There's a road that shouldn’t be, A town you should not see\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-horror-game-now-that-its-spookiest-unsolved-mystery-is-beaming-through-car-radios/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-09T00:56:57.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/Vzfuw5FNSSuZ4qitibKnSX-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "gamesradar-b6399ed44824ca",
+      "title": "GTA 6 is \"mind-blowing,\" says Kingdom Come 2 lead: \"It's the sum of all the little things\"",
+      "excerpt": "\"It's how Lucia greets you when you come home or when Jason greets you\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-open-world-is-mind-blowing-says-kingdom-come-deliverance-2-lead-its-the-sum-of-all-the-little-things/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-08T21:26:40.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZXZG5Fz6pTkbGmN9zrfbvN-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
     {
       "id": "the-verge-games-8dff44808aad50",
       "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
@@ -148,48 +190,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-08T12:21:30.000Z",
       "image": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=690&quality=85&format=jpg&auto=webp",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "gamesradar-b19001940b8594",
-      "title": "Here's what you can do with GTA 6 watches",
-      "excerpt": "Watches in GTA 6 aren't a type of loot that can be sold",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-08T11:55:52.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/RcwwozRQAQNX7pmQhE67M3-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "gamesradar-d991739d404486",
-      "title": "New GTA 6 update fixes progression blockers and more",
-      "excerpt": "Jason and Lucia can no longer clip through the map when using their phones, either",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/new-gta-6-update-fixes-progression-blockers-but-it-remains-to-be-seen-if-rockstar-is-leaving-a-popular-money-making-exploit-alone/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-08T11:30:41.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/kXxRcs5m5M3ZTbzPSUWyRD-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "gamesradar-b41c4d24cb23b3",
-      "title": "Rockstar wanted GTA 6 to feel \"timeless, tonally,\" which is why it passed on \"'6-7' memes\"",
-      "excerpt": "\"The trickiest stuff to play with is the most modern stuff that may age poorly, but Michael Mann? Always.\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-wanted-gta-6-to-feel-timeless-tonally-which-is-why-it-passed-on-6-7-memes-in-favor-of-classics-from-the-60s-and-70s/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-08T00:41:09.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/9fst5TAM4PncQmLQFGsT7Y-1920-80.jpg",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
@@ -302,20 +302,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-06T11:39:09.000Z",
       "image": "https://cdn.mos.cms.futurecdn.net/KAVCkMQ6m9p7Ayo6NQ3BdD-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "pc-gamer-5650a786aadc3c",
-      "title": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
-      "excerpt": "The lead writer left Rockstar right before the pandemic, but his sensibility lives on in his comics.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-05T17:00:00.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/YNPRcJjrDG3mhoncdWFeMf-1920-80.jpg",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
@@ -456,6 +442,20 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-02T11:38:30.000Z",
       "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-23.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "eurogamer-a0415d5cac3b65",
+      "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
+      "excerpt": "Steam's revenue dropped in November 2026 compared to the same period the year before - the first time Valve has ever recorded a loss for the year-to-year window, Alinea Analytics has reported. The virtual storefront had an estimated income of $1.59bn last mont",
+      "url": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
+      "source": "Eurogamer",
+      "sourceUrl": "https://www.eurogamer.net",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-02T10:29:50.000Z",
+      "image": "https://assetsio.gnwcdn.com/steam-chart-down.jpg?width=690&quality=85&format=jpg&auto=webp",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
