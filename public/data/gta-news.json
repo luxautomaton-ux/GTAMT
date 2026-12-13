@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:10:33.204Z",
+  "generatedAt": "2026-12-13T13:30:45.725Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,20 @@
     }
   ],
   "items": [
+    {
+      "id": "gamesradar-93ff1795d0508e",
+      "title": "Red Dead Redemption 2 taught Rockstar to be \"really clear\" in GTA 6",
+      "excerpt": "\"At that level of fidelity, it was jarring.\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-13T12:14:40.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/2vDiAZxqVvWPPTJHqgEk6U-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
     {
       "id": "gamesradar-d062707c863206",
       "title": "GTA 6 left Rob Nelson \"frustrated\" during 100-hour playthroughs as he couldn't do or see everything",
@@ -442,20 +456,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-02T17:32:20.000Z",
       "image": "https://assetsio.gnwcdn.com/sam-houser-rockstar-absurd-ventures.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "eurogamer-59d88fe5ae2ca6",
-      "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
-      "excerpt": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds. But there are arguably just as many thrills in seeing how Rockstar's peerlessly detailed game world, with its many overlapping systems,",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
-      "source": "Eurogamer",
-      "sourceUrl": "https://www.eurogamer.net",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-02T15:00:00.000Z",
-      "image": "https://assetsio.gnwcdn.com/Brian_Heder_01_y9CwJAd.jpg?width=690&quality=85&format=jpg&auto=webp",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
