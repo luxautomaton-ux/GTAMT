@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:32:17.245Z",
+  "generatedAt": "2026-12-13T00:10:33.204Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,34 @@
     }
   ],
   "items": [
+    {
+      "id": "gamesradar-d062707c863206",
+      "title": "GTA 6 left Rob Nelson \"frustrated\" during 100-hour playthroughs as he couldn't do or see everything",
+      "excerpt": "\"Some people have been waiting a long time for this, and it isn't something that's meant to be rushed through.\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-12T14:04:53.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/CevWitg9Hm9wpqsxxTNTUV-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "eurogamer-a7befc2389616a",
+      "title": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
+      "excerpt": "Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie tries to convince his mum he is who he says he is, Connor gets a-raiding, and Chris gets uppity about his little space men.",
+      "url": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
+      "source": "Eurogamer",
+      "sourceUrl": "https://www.eurogamer.net",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "image": "https://assetsio.gnwcdn.com/blood-ravens-lore.png?width=690&quality=85&format=jpg&auto=webp",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
     {
       "id": "gamesradar-c343a67dd5e6df",
       "title": "God of War lead calls GTA 6 a \"masterpiece that didn’t have to be\"",
@@ -153,20 +181,6 @@
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
     },
     {
-      "id": "gamesradar-a1609649375bd9",
-      "title": "GTA 6 fans furious as The Game Awards casually spoil one of Rockstar's final missions with 0 warning",
-      "excerpt": "\"Who greenlit this?\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-furious-as-the-game-awards-casually-spoil-one-of-rockstars-final-missions-with-no-warning-i-genuinely-cant-believe-they-did-that/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-11T11:38:35.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/ruB3Hrjv4rqSN9d38kkzEV-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
       "id": "eurogamer-2b9d2446b95235",
       "title": "Vote now to have your say in Eurogamer readers' top 50 games of 2026",
       "excerpt": "Somehow another year has passed, and what a year in gaming it's been! A year mostly defined by GTA 6, perhaps, whose juggernaut impact was felt well before its eventual arrival this November. But as all-consuming as GTA 6 was, there's been plenty of other good",
@@ -195,20 +209,6 @@
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
     },
     {
-      "id": "gamesradar-ff68dea4006508",
-      "title": "GTA 6 boss says players still want \"single-player experiences of all shapes and sizes\"",
-      "excerpt": "Rockstar all but sweeped the evening",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-11T04:56:16.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
       "id": "pc-gamer-a4c3ee357f2852",
       "title": "Grand Theft Auto 6 dominates The Game Awards 2026",
       "excerpt": "Here's the full list of winners.",
@@ -218,20 +218,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-11T04:34:23.000Z",
       "image": "https://cdn.mos.cms.futurecdn.net/cWQtsePKMixyJeFwH4MJ5X-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "pc-gamer-85ad096f6e8b0a",
-      "title": "Lucia actor Manni L Perez wins Best Performance at The Game Awards, says GTA 6 is a testament to the work of 'actual artists, real people, real creatives'",
-      "excerpt": "That's the first big award for Grand Theft Auto 6 of what will probably be many.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-11T01:26:06.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/mxFKf9o8duhhygDQSRt9Aj-1920-80.png",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
@@ -456,6 +442,20 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-02T17:32:20.000Z",
       "image": "https://assetsio.gnwcdn.com/sam-houser-rockstar-absurd-ventures.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "eurogamer-59d88fe5ae2ca6",
+      "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
+      "excerpt": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds. But there are arguably just as many thrills in seeing how Rockstar's peerlessly detailed game world, with its many overlapping systems,",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
+      "source": "Eurogamer",
+      "sourceUrl": "https://www.eurogamer.net",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "image": "https://assetsio.gnwcdn.com/Brian_Heder_01_y9CwJAd.jpg?width=690&quality=85&format=jpg&auto=webp",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
