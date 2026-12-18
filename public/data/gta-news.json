@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:34:45.384Z",
+  "generatedAt": "2026-12-18T05:27:31.528Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,20 @@
     }
   ],
   "items": [
+    {
+      "id": "gamesradar-0b577f10190c16",
+      "title": "The Witcher 4 leads say they're \"in awe\" of GTA 6, but they're not comparing themselves to Rockstar",
+      "excerpt": "\"We can't do everything, so let's do the things that are most important\"",
+      "url": "https://www.gamesradar.com/games/the-witcher/we-are-not-comparing-ourselves-to-gta-6-the-witcher-4-leads-say-theyre-in-awe-of-rockstars-opus-but-its-about-picking-our-battles/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-18T00:19:57.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/HPgP38Qg9EhcgopyPh9gXS-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
     {
       "id": "pc-gamer-514e868cad6493",
       "title": "The first 10 GTA 6 mods we want when it comes to PC",
@@ -232,20 +246,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-17T12:13:06.000Z",
       "image": "https://cdn.mos.cms.futurecdn.net/vPE7YkjMtcX63uPzcAgCPB-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "gamesradar-a9eb25882378bb",
-      "title": "PlayStation's 2026 will be defined by one game, but other factors will shape it for years to come",
-      "excerpt": "Year in Review 2026 | The shadow of GTA 6 stands tall, and PS5 is the place to play it, but it doesn't erase everything else",
-      "url": "https://www.gamesradar.com/games/playstations-2026-will-be-defined-by-one-game-but-other-factors-will-shape-it-for-years-to-come/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-16T18:00:00.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/3jAKPjc4bTNs5aAP5qxegB-1920-80.jpg",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
