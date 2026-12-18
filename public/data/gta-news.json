@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:27:31.528Z",
+  "generatedAt": "2026-12-18T15:02:37.985Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,34 @@
     }
   ],
   "items": [
+    {
+      "id": "pc-gamer-74b8a4a15c3c8a",
+      "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
+      "excerpt": "\"The best time to adjust as a game developer was a year or two ago, and the second best time is now.\"",
+      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-18T13:27:54.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "gamesradar-fe8f2612d67717",
+      "title": "Should you buy a PlayStation Portal for GTA 6?",
+      "excerpt": "The PS5 is incredibly difficult to get your hands on right now, but is the PlayStation Portal a worthy alternative?",
+      "url": "https://www.gamesradar.com/hardware/handhelds/should-you-buy-a-playstation-portal-for-gta-6/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-18T12:56:48.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/u5auVNnTKkXcZ4nuh2MBBG-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
     {
       "id": "gamesradar-0b577f10190c16",
       "title": "The Witcher 4 leads say they're \"in awe\" of GTA 6, but they're not comparing themselves to Rockstar",
@@ -167,34 +195,6 @@
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
     },
     {
-      "id": "gamesradar-7a0db7117b971d",
-      "title": "GTA 6 Vectre location and guide",
-      "excerpt": "The Emperor Vectre is a good sports car that works as a street racer in Grand Theft Auto 6",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vectre/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-17T14:37:22.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/LFPdhQp4MTRp49QB7D5wfX-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "gamesradar-621ebb6d3e4f75",
-      "title": "Where to find a GTA 6 Pegassi Tempesta",
-      "excerpt": "This gorgeous sports car is one of the nicest to drive, so here's where to grab a GTA 6 Pegassi Tempesta",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-tempesta/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-17T14:14:35.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/UUDJBw8n5yAAYwQDHq6Erc-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
       "id": "the-verge-games-63c85b36eb2e01",
       "title": "GTA VI has made me obsessed with virtual photography",
       "excerpt": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" - devoted bird-watchers, Ocean's Eleven-lev",
@@ -237,20 +237,6 @@
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
     },
     {
-      "id": "gamesradar-46f77a351445e1",
-      "title": "How to find a Golden Fox in GTA 6",
-      "excerpt": "For one of Bret's Target Deck hunting missions in GTA 6, you need to bag a Golden Fox",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-golden-fox/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-17T12:13:06.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/vPE7YkjMtcX63uPzcAgCPB-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
       "id": "pc-gamer-36292966bed0c9",
       "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
       "excerpt": "\"It's a great game. I enjoyed it.\"",
@@ -288,20 +274,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-16T11:40:30.000Z",
       "image": "https://assetsio.gnwcdn.com/Witcher-4-Ma%C5%82gorzata.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "pc-gamer-7335dfb7c62a7a",
-      "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
-      "excerpt": "Daniel Vogel, chief operating officer at Epic, believes the recent release of OpenAI's GPT-6.3 Astra model represents \"a fundamental shift in artistic expression.\"",
-      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
-      "source": "PC Gamer",
-      "sourceUrl": "https://www.pcgamer.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-15T20:18:58.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/AcdJAwhDDrMcgdCiMZLoN6-1920-80.jpg",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
@@ -377,34 +349,6 @@
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
     },
     {
-      "id": "the-verge-games-bf05492a87bd2c",
-      "title": "Xbox lifts bans triggered by profane GTA VI achievement",
-      "excerpt": "Xbox moderation didn’t like GTA VI’s tits and ass. | Image: Cath Virginia / The Verge, Rockstar Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily titled achievement in Grand Theft ",
-      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
-      "source": "The Verge Gaming",
-      "sourceUrl": "https://www.theverge.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-14T10:36:50.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "the-verge-games-97d77fe62b267b",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "excerpt": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and r",
-      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-      "source": "The Verge Gaming",
-      "sourceUrl": "https://www.theverge.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-13T19:43:13.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
       "id": "eurogamer-a7befc2389616a",
       "title": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
       "excerpt": "Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie tries to convince his mum he is who he says he is, Connor gets a-raiding, and Chris gets uppity about his little space men.",
@@ -459,6 +403,62 @@
       "category": "Investor Radar",
       "riskFlag": false,
       "moneyAngle": "Add it to the TTWO catalyst log as education only: source, date, market context, and no buy/sell signal."
+    },
+    {
+      "id": "eurogamer-4c999dc4b71e0f",
+      "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
+      "excerpt": "Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in the Americas) and we'll be covering the news and announcements live as they happen, right here.",
+      "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+      "source": "Eurogamer",
+      "sourceUrl": "https://www.eurogamer.net",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-10T12:55:00.000Z",
+      "image": "https://assetsio.gnwcdn.com/the-game-awards-2026-live-report.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "eurogamer-665abf573b285c",
+      "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
+      "excerpt": "Don't expect GTA 6 Online to come out until next summer at the earliest, according to a new report.",
+      "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
+      "source": "Eurogamer",
+      "sourceUrl": "https://www.eurogamer.net",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-09T20:19:10.000Z",
+      "image": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "eurogamer-280047d60beb6e",
+      "title": "The big GTA 6 interview: how Rockstar Games made a modern classic",
+      "excerpt": "If you want an idea of what kind of developer Rockstar Games might be, consider the backflip. Amongst all the breathless hype following GTA 6's big Netflix gameplay debut in August of this year, there was one, frankly very silly nitpick that began to emerge. S",
+      "url": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
+      "source": "Eurogamer",
+      "sourceUrl": "https://www.eurogamer.net",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-09T12:02:10.000Z",
+      "image": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=690&quality=85&format=jpg&auto=webp",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "eurogamer-f61e35db1d0bb5",
+      "title": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
+      "excerpt": "Up until this point, owning a gaming console was the only way to play Grand Theft Auto 6. While you could stream the game through the cloud on Xbox consoles - including last-gen console Xbox One - there was no way to stream it to other devices.",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
+      "source": "Eurogamer",
+      "sourceUrl": "https://www.eurogamer.net",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-09T11:33:50.000Z",
+      "image": "https://assetsio.gnwcdn.com/ULTIMATE_EDITION_STOCK_305_01.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
     }
   ],
   "videos": [
