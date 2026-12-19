@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:32:42.992Z",
+  "generatedAt": "2026-12-19T05:16:38.799Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,20 @@
     }
   ],
   "items": [
+    {
+      "id": "gamesradar-8a18e7db157614",
+      "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
+      "excerpt": "PS6SX2 is coming to JoySystem",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/hacker-turns-gta-6s-in-game-console-into-a-real-ps2-emulator-so-jason-can-play-grand-theft-auto-vice-city-stories/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-18T21:17:19.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/4h7yFHUnFmZ9dYBmpQEMyP-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
     {
       "id": "gamesradar-6170662912b540",
       "title": "Where to scan No Flusher Tags in GTA 6 to solve the conspiracy and unlock Andrew Node's supercar",
@@ -442,20 +456,6 @@
       "sourceType": "official",
       "publishedAt": "2026-11-19T12:00:00.000Z",
       "image": "https://www.rockstargames.com/VI/_next/static/media/GTAVI_Official_Cover_Art_Landscape.03y6bcce9e2jr.jpg?akim=1&imdensity=1&imwidth=1920",
-      "category": "Official",
-      "riskFlag": false,
-      "moneyAngle": "Turn this into a member source-of-truth brief before building routes, preorder explainers, or course updates."
-    },
-    {
-      "id": "take-two-ir-2939d119a7281b",
-      "title": "Take-Two Interactive Software, Inc. Reports Results for Fiscal Second Quarter 2027",
-      "excerpt": "Fiscal second quarter Net Bookings were $1.60 billion Company updates fiscal year 2027 outlook and reiterates expectation for Net Bookings of $8.0 to $8.2 billion NEW YORK --(BUSINESS WIRE)--Nov. 9, 2026-- Take-Two Interactive Software, Inc. (NASDAQ:TTWO) toda",
-      "url": "https://ir.take2games.com/news-releases/news-release-details/take-two-interactive-software-inc-reports-results-fiscal-4",
-      "source": "Take-Two Investor Relations",
-      "sourceUrl": "https://ir.take2games.com",
-      "sourceType": "official",
-      "publishedAt": "2026-11-09T21:05:00.000Z",
-      "image": "https://www.rockstargames.com/VI/_next/static/media/GTAVI_Trailer1_poster.12x2gvspcm_3m.jpg?akim=1&imdensity=1&imwidth=1920",
       "category": "Official",
       "riskFlag": false,
       "moneyAngle": "Turn this into a member source-of-truth brief before building routes, preorder explainers, or course updates."
