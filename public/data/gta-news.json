@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:56:38.477Z",
+  "generatedAt": "2026-12-22T06:46:04.412Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -139,20 +139,6 @@
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
     },
     {
-      "id": "gamesradar-8a18e7db157614",
-      "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
-      "excerpt": "PS6SX2 is coming to JoySystem",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/hacker-turns-gta-6s-in-game-console-into-a-real-ps2-emulator-so-jason-can-play-grand-theft-auto-vice-city-stories/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-18T21:17:19.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/4h7yFHUnFmZ9dYBmpQEMyP-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
       "id": "the-verge-games-a671bc6daec091",
       "title": "GTA VI had the biggest game launch in US history",
       "excerpt": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the biggest video game launch in US history i",
@@ -162,20 +148,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-17T14:54:28.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "the-verge-games-63c85b36eb2e01",
-      "title": "GTA VI has made me obsessed with virtual photography",
-      "excerpt": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" - devoted bird-watchers, Ocean's Eleven-lev",
-      "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
-      "source": "The Verge Gaming",
-      "sourceUrl": "https://www.theverge.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1a24c08044126-screenshotUrl.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
@@ -319,20 +291,6 @@
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "eurogamer-571d7f43117b66",
-      "title": "The original BioShock is getting a remake, but you're going to have to wait until 2028 to dive back into Rapture",
-      "excerpt": "Remake fans, look sharp: the original BioShock is the latest game to get the full, ground-up remake treatment. Revealed at this evening's Game Awards 2026 ceremony, publisher Take-Two debuted the game after rampant fan speculation sort-of dampened the surprise",
-      "url": "https://www.eurogamer.net/bioshock-remake-game-awards-reveal-trailer",
-      "source": "Eurogamer",
-      "sourceUrl": "https://www.eurogamer.net",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-11T01:23:20.000Z",
-      "image": "https://assetsio.gnwcdn.com/THE-GAME-AWARDS-2026_-Official-4K60-Livestream-(TODAY---7_30p-ET_4_30p-PT_12_30a-GMT)-1-23-37-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
-      "category": "Investor Radar",
-      "riskFlag": false,
-      "moneyAngle": "Add it to the TTWO catalyst log as education only: source, date, market context, and no buy/sell signal."
     },
     {
       "id": "take-two-ir-0b4708fe3dd997",
