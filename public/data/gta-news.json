@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:54:17.970Z",
+  "generatedAt": "2026-12-22T21:29:29.481Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,62 @@
     }
   ],
   "items": [
+    {
+      "id": "gamesradar-127fd3d4d86493",
+      "title": "Red Dead Redemption 3 has \"probably\" been in the works \"for a while,\" says ex-GTA 5 dev",
+      "excerpt": "\"If anybody's going to do it right, it's studios like Rockstar\"",
+      "url": "https://www.gamesradar.com/games/red-dead/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockstar-will-have-to-use-ai-to-fast-track-it/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-22T19:20:12.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/BaNNcPeige7cis7S9EyHVU-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "gamesradar-9c2bf200dcf6aa",
+      "title": "How to trigger the GTA 6 Satan encounter and go to Hell",
+      "excerpt": "Here's how to find the Hell House in GTA 6 and begin the secret Devil encounter",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-22T17:41:22.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/2tji6DLmJfwPwKvbiE8C7a-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "gamesradar-e45d4ed9e3a9f3",
+      "title": "Where to find the Peewees Billboards in GTA 6 to get a unique outfit and free food",
+      "excerpt": "A Snapmatic competition for Mr Enigma asks you to locate GTA 6 Peewees Billboards, with a special cap and t-shirt as your prize",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-peewees-billboards/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-22T17:39:17.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/WnmCH9aKCo2sCAC7a8xZKm-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "gamesradar-ce506b8fd40cb5",
+      "title": "GTA 6's final safehouse is \"poetic beauty,\" Rockstar lead says, because \"it's got everything\" except \"your freedom\"",
+      "excerpt": "\"it’s got everything that a selfish GTA player would want\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-final-safehouse-is-poetic-beauty-rockstar-lead-says-because-its-got-everything-except-your-freedom/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-22T17:35:47.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/xTuS7DgX2V4XLag6TCRu2Y-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
     {
       "id": "gamesradar-357cdf113b8afa",
       "title": "What is the GTA 6 Apple Farm garage code to get the Declasse Applesauce Bobcat?",
@@ -400,20 +456,6 @@
       "sourceType": "official",
       "publishedAt": "2026-09-01T12:00:00.000Z",
       "image": "https://www.rockstargames.com/VI/_next/static/media/Jason_Duval_05.0kxp6enhvzqka.jpg?akim=1&imdensity=1&imwidth=1920",
-      "category": "Official",
-      "riskFlag": false,
-      "moneyAngle": "Turn this into a member source-of-truth brief before building routes, preorder explainers, or course updates."
-    },
-    {
-      "id": "take-two-ir-3f77fc2208848d",
-      "title": "Take-Two Interactive Software, Inc. Reports Results for Fiscal First Quarter 2027",
-      "excerpt": "Fiscal first quarter Net Bookings were $1.39 billion, slightly above Company's guidance range Company updates fiscal year 2027 outlook and reiterates expectation for Net Bookings of $8.0 to $8.2 billion NEW YORK --(BUSINESS WIRE)--Aug. 7, 2026-- Take-Two Inter",
-      "url": "https://ir.take2games.com/news-releases/news-release-details/take-two-interactive-software-inc-reports-results-fiscal-first-6",
-      "source": "Take-Two Investor Relations",
-      "sourceUrl": "https://ir.take2games.com",
-      "sourceType": "official",
-      "publishedAt": "2026-08-07T11:30:00.000Z",
-      "image": "https://www.rockstargames.com/VI/_next/static/media/Jason_Duval_06.086o72llg6~1p.jpg?akim=1&imdensity=1&imwidth=1920",
       "category": "Official",
       "riskFlag": false,
       "moneyAngle": "Turn this into a member source-of-truth brief before building routes, preorder explainers, or course updates."
