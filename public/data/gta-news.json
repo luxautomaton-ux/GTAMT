@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:04:33.903Z",
+  "generatedAt": "2026-12-23T15:49:18.893Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -190,34 +190,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-22T09:55:40.000Z",
       "image": "https://assetsio.gnwcdn.com/gta6-all-unique-weapons-locations-00.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "gamesradar-dcb493c955965f",
-      "title": "GTA 6 is the first \"truly next-gen\" game for PS5 and Xbox Series X, says BioShock creator",
-      "excerpt": "\"if you don't take risks, then the consumer doesn't care\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-the-first-truly-next-gen-game-says-bioshock-creator-as-ps5-and-xbox-series-x-struggled-to-find-that-feeling/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-21T17:28:08.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/AJMTsqkfUACEPoAjMBhSpn-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "gamesradar-59a81863eae81f",
-      "title": "GTA 6 players plead with Rockstar: please make the cops do their job",
-      "excerpt": "Vice City's finest are clearly more concerned with Jason and Lucia",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-plead-with-rockstar-please-make-the-cops-do-their-job/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-21T16:40:34.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/SP7nn8rYzBL4MseZshjQfX-1920-80.jpg",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
@@ -456,6 +428,34 @@
       "sourceType": "official",
       "publishedAt": "2026-10-08T13:00:00.000Z",
       "image": "https://www.rockstargames.com/VI/_next/static/media/Jason_Duval_02.1486~7_v40cn..jpg?akim=1&imdensity=1&imwidth=1920",
+      "category": "Official",
+      "riskFlag": false,
+      "moneyAngle": "Turn this into a member source-of-truth brief before building routes, preorder explainers, or course updates."
+    },
+    {
+      "id": "take-two-ir-0ecfad44093ef8",
+      "title": "Take-Two Interactive to Host Webcast of 2026 Annual Meeting of Stockholders",
+      "excerpt": "NEW YORK --(BUSINESS WIRE)--Sep. 10, 2026-- Take-Two Interactive Software, Inc. (NASDAQ: TTWO) today announced that the Company will host a webcast of its 2026 Annual Meeting of Stockholders which is being held as a virtual, audio-only meeting hosted online at",
+      "url": "https://ir.take2games.com/news-releases/news-release-details/take-two-interactive-host-webcast-2026-annual-meeting",
+      "source": "Take-Two Investor Relations",
+      "sourceUrl": "https://ir.take2games.com",
+      "sourceType": "official",
+      "publishedAt": "2026-09-10T12:00:00.000Z",
+      "image": "https://www.rockstargames.com/VI/_next/static/media/Jason_Duval_03.0-1vum7x-3vtp.jpg?akim=1&imdensity=1&imwidth=1920",
+      "category": "Official",
+      "riskFlag": false,
+      "moneyAngle": "Turn this into a member source-of-truth brief before building routes, preorder explainers, or course updates."
+    },
+    {
+      "id": "take-two-ir-fb467d2bbb6ce9",
+      "title": "Zynga Poker Taps Keegan-Michael Key To Bring Out Your ‘Inner Winner’",
+      "excerpt": "Emmy-winner headlines new series of spots directed by Jody Hill; will debut as official in-game host for new ‘Poker Dash’ feature coming soon SAN MATEO, Calif. --(BUSINESS WIRE)--Sep. 1, 2026-- Zynga Inc., a wholly-owned publishing label of Take-Two Interactiv",
+      "url": "https://ir.take2games.com/news-releases/news-release-details/zynga-poker-taps-keegan-michael-key-bring-out-your-inner-winner",
+      "source": "Take-Two Investor Relations",
+      "sourceUrl": "https://ir.take2games.com",
+      "sourceType": "official",
+      "publishedAt": "2026-09-01T12:00:00.000Z",
+      "image": "https://www.rockstargames.com/VI/_next/static/media/Jason_Duval_05.0kxp6enhvzqka.jpg?akim=1&imdensity=1&imwidth=1920",
       "category": "Official",
       "riskFlag": false,
       "moneyAngle": "Turn this into a member source-of-truth brief before building routes, preorder explainers, or course updates."
