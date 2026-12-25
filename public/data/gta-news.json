@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:06:25.361Z",
+  "generatedAt": "2026-12-25T15:45:13.262Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,34 @@
     }
   ],
   "items": [
+    {
+      "id": "gamesradar-f1184cb1becc79",
+      "title": "Here's the best way to play through every chapter in GTA 6",
+      "excerpt": "GTA 6 is an absolutely colossal game that can be played in lots of different ways",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-all-chapters-guide/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-25T14:00:00.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "eurogamer-01d7fb2912c6a7",
+      "title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+      "excerpt": "Hello and Merry Christmas, and welcome to a special edition of our regular feature where we say a bit about the games we've been playing! This time, though, we're marking the holidays with something a bit different. With a bit of time off to relax and unwind, ",
+      "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
+      "source": "Eurogamer",
+      "sourceUrl": "https://www.eurogamer.net",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-25T08:00:00.000Z",
+      "image": "https://assetsio.gnwcdn.com/ocarina-of-time-remake-5.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "category": "Launch Commerce",
+      "riskFlag": false,
+      "moneyAngle": "Use this for legal preorder guides, affiliate shopping comparisons, and launch-week buyer education."
+    },
     {
       "id": "gamesradar-96c222ba7acf37",
       "title": "Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
@@ -288,20 +316,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-12T08:00:00.000Z",
       "image": "https://assetsio.gnwcdn.com/blood-ravens-lore.png?width=690&quality=85&format=jpg&auto=webp",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "eurogamer-438f2c4fed4933",
-      "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
-      "excerpt": "More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: GTA 6 won Game of the Year, Best Game Direction, Best Narrative, Best Score & Music, Best Audio Design, Best Action/Adventure Game, and was the top pick for ",
-      "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
-      "source": "Eurogamer",
-      "sourceUrl": "https://www.eurogamer.net",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-11T15:09:20.000Z",
-      "image": "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=690&quality=85&format=jpg&auto=webp",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
