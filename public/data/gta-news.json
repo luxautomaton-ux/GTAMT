@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:57:25.941Z",
+  "generatedAt": "2026-12-26T14:55:29.003Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,34 @@
     }
   ],
   "items": [
+    {
+      "id": "gamesradar-ffea4f47fa06c7",
+      "title": "The best secrets in GTA 6 that Rockstar don't tell you about",
+      "excerpt": "The best hidden missions and secrets in Leonida are all laid out here",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secrets/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-26T14:00:00.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/LBMSSFX8CRHc95SqnVVzq-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "gamesradar-ad1b7e6661f1b3",
+      "title": "Rockstar Games raises hopes for GTA 6 Online's RP servers after trademarking \"SixM\"",
+      "excerpt": "Potentially a follow-up to GTA Online's FiveM",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-26T13:50:19.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/kXxRcs5m5M3ZTbzPSUWyRD-1920-80.jpg",
+      "category": "Server Ops",
+      "riskFlag": false,
+      "moneyAngle": "Turn the update into FiveM/server-owner education around legal setup, safety, and monetization rules."
+    },
     {
       "id": "gamesradar-f1184cb1becc79",
       "title": "Here's the best way to play through every chapter in GTA 6",
@@ -302,20 +330,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-15T11:07:40.000Z",
       "image": "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "eurogamer-a7befc2389616a",
-      "title": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
-      "excerpt": "Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie tries to convince his mum he is who he says he is, Connor gets a-raiding, and Chris gets uppity about his little space men.",
-      "url": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
-      "source": "Eurogamer",
-      "sourceUrl": "https://www.eurogamer.net",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-12T08:00:00.000Z",
-      "image": "https://assetsio.gnwcdn.com/blood-ravens-lore.png?width=690&quality=85&format=jpg&auto=webp",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
