@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:42:25.214Z",
+  "generatedAt": "2026-12-28T19:05:36.390Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,34 @@
     }
   ],
   "items": [
+    {
+      "id": "gamesradar-b35e913b661d58",
+      "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\"",
+      "excerpt": "\"Why would they still be criminals?\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-28T17:24:38.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "gamesradar-1e25ac027e351c",
+      "title": "Rockstar was working on GTA 2.5 set in Miami, but it \"got canned,\" ex-Grand Theft Auto lead reveals",
+      "excerpt": "GTA 2 was going to get an expansion, it sounds like",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-was-working-on-gta-2-5-set-in-miami-but-it-got-canned-ex-grand-theft-auto-lead-reveals/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-28T11:53:15.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/VU4f3wn2DTq93XxVsvky5e-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
     {
       "id": "gamesradar-71866b3b1fa825",
       "title": "The best games like GTA 6 that you can play right now",
@@ -151,48 +179,6 @@
       "category": "Launch Commerce",
       "riskFlag": false,
       "moneyAngle": "Use this for legal preorder guides, affiliate shopping comparisons, and launch-week buyer education."
-    },
-    {
-      "id": "gamesradar-96c222ba7acf37",
-      "title": "Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
-      "excerpt": "\"You can do this thing with dog s***\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-24T19:00:00.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/2DieKQqcS5yobuLfWXm93e-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "gamesradar-6ad2af5a960362",
-      "title": "GTA San Andreas technical director: \"We were just trying to stay ahead of the pack\"",
-      "excerpt": "Obbe Vermeij doesn't think Rockstar was an industry leader in the early '00s",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/quote-of-the-day-from-gta-san-andreas-technical-director-we-were-just-trying-to-stay-ahead-of-the-pack/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-24T18:00:00.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/JztZWsGXcwVZkUnRMdgT2V-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "gamesradar-8627ee1cca536d",
-      "title": "All the GTA 6 Christmas easter eggs to enjoy this holiday",
-      "excerpt": "There are a few GTA 6 holiday secrets hidden around Leonida, so here's where to find them all",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-24T12:05:38.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/jiS68EdkwM64muE9ybWJd4-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
     },
     {
       "id": "eurogamer-455624f1d455ec",
