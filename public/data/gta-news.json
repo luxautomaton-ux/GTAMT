@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:33:54.497Z",
+  "generatedAt": "2026-12-30T06:34:44.451Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,34 @@
     }
   ],
   "items": [
+    {
+      "id": "pc-gamer-92dc65118f6ed0",
+      "title": "GTA 6 just made me love Crimson Desert even more",
+      "excerpt": "Pywel is just fantasy Florida.",
+      "url": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-29T18:00:00.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/JeYrGUYDincKMUPPpEMWCe-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
+    {
+      "id": "gamesradar-4357057d373c20",
+      "title": "Rockstar hired someone to campaign \"against\" GTA 1 in the UK, which gave it \"a good boost,\" dev says",
+      "excerpt": "Obbe Vermeij recalls, \"for GTA 3 and onwards they didn't sort of market it that way\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/for-gta-1-rockstar-hired-someone-to-campaign-against-the-game-in-the-uk-which-gave-it-a-good-boost-once-the-parliament-started-talking-about-it/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-29T17:30:00.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/EZqR7drY79nMCegVAMzfqk-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
     {
       "id": "eurogamer-c169d132244958",
       "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
@@ -162,34 +190,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-27T14:00:00.000Z",
       "image": "https://cdn.mos.cms.futurecdn.net/irD8BopW54FgPaVvaeJaDa-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "gamesradar-8964bba3726588",
-      "title": "Why GTA 6 is the ultimate argument against AI, according to devs: \"Can only be made by humans\"",
-      "excerpt": "Game developers examine the long-term impact of Grand Theft Auto 6 on games",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/why-gta-6-is-the-ultimate-argument-against-ai-according-to-devs-a-game-like-this-can-only-be-made-by-humans/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-26T17:00:00.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/STwJ4Uwt5q6Ra52GeeQJ7T-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "gamesradar-ffea4f47fa06c7",
-      "title": "The best secrets in GTA 6 that Rockstar don't tell you about",
-      "excerpt": "The best hidden missions and secrets in Leonida are all laid out here",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secrets/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-26T14:00:00.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/LBMSSFX8CRHc95SqnVVzq-1920-80.jpg",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
