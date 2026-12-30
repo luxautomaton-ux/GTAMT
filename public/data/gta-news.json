@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:09:34.842Z",
+  "generatedAt": "2026-12-30T22:08:23.174Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,20 @@
     }
   ],
   "items": [
+    {
+      "id": "gamesradar-e9411919ea70e4",
+      "title": "GTA 6 is \"a smart game that assumes its players are smart,\" veteran dev says",
+      "excerpt": "Rockstar created an \"anecdote engine\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/its-one-thing-to-spend-a-lot-of-money-its-another-thing-to-spend-it-this-well-gta-6-is-a-smart-game-that-assumes-its-players-are-smart-veteran-dev-says/",
+      "source": "GamesRadar+",
+      "sourceUrl": "https://www.gamesradar.com",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-30T18:11:03.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
     {
       "id": "gamesradar-b2cf2e3629e7b3",
       "title": "Devs hope GTA 6 gives other games the confidence to be weird",
@@ -204,20 +218,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-28T11:53:15.000Z",
       "image": "https://cdn.mos.cms.futurecdn.net/VU4f3wn2DTq93XxVsvky5e-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "gamesradar-71866b3b1fa825",
-      "title": "The best games like GTA 6 that you can play right now",
-      "excerpt": "Here are the 10 best games like GTA 6 to play right now if you are waiting for Rockstar's latest title to head to PC, or you're looking for something new",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/games-like-gta-6/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-27T14:00:00.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/irD8BopW54FgPaVvaeJaDa-1920-80.jpg",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
