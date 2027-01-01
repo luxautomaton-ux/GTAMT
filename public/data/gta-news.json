@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:26:42.920Z",
+  "generatedAt": "2027-01-01T06:58:56.538Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,20 @@
     }
   ],
   "items": [
+    {
+      "id": "eurogamer-5766ff3f5ae6fd",
+      "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+      "excerpt": "GTA 6 has reportedly sold more than 65 million copies since launch.",
+      "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+      "source": "Eurogamer",
+      "sourceUrl": "https://www.eurogamer.net",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-31T17:24:40.000Z",
+      "image": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-clubbing.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
     {
       "id": "eurogamer-eccec0b0b324cd",
       "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
@@ -246,20 +260,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-28T17:24:38.000Z",
       "image": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "gamesradar-1e25ac027e351c",
-      "title": "Rockstar was working on GTA 2.5 set in Miami, but it \"got canned,\" ex-Grand Theft Auto lead reveals",
-      "excerpt": "GTA 2 was going to get an expansion, it sounds like",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-was-working-on-gta-2-5-set-in-miami-but-it-got-canned-ex-grand-theft-auto-lead-reveals/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-28T11:53:15.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/VU4f3wn2DTq93XxVsvky5e-1920-80.jpg",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
