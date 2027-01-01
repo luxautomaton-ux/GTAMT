@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:58:56.538Z",
+  "generatedAt": "2027-01-01T16:43:49.495Z",
   "sourceMode": "Build-time RSS scraper for static GitHub Pages.",
   "rightsNote": "Attribution-only feed: titles, short excerpts, source labels, links, and available media thumbnails. GTA Money Team does not republish full articles.",
   "sources": [
@@ -68,6 +68,20 @@
     }
   ],
   "items": [
+    {
+      "id": "eurogamer-905ae21873bfcf",
+      "title": "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\"",
+      "excerpt": "That's it, the year is done, and another new one begins. Happy New Year! May 2027 bring you many pleasant surprises and the time you need to clear your gaming backlogs.",
+      "url": "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
+      "source": "Eurogamer",
+      "sourceUrl": "https://www.eurogamer.net",
+      "sourceType": "publisher",
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "image": "https://assetsio.gnwcdn.com/eurogamer-readers-top-50-games-of-2026-GOTY.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "category": "News",
+      "riskFlag": false,
+      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
+    },
     {
       "id": "eurogamer-5766ff3f5ae6fd",
       "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
@@ -246,20 +260,6 @@
       "sourceType": "publisher",
       "publishedAt": "2026-12-29T08:00:00.000Z",
       "image": "https://cdn.mos.cms.futurecdn.net/Ndx9Po2DyeMQk2zv6KgM6B-1920-80.jpg",
-      "category": "News",
-      "riskFlag": false,
-      "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
-    },
-    {
-      "id": "gamesradar-b35e913b661d58",
-      "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\"",
-      "excerpt": "\"Why would they still be criminals?\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
-      "source": "GamesRadar+",
-      "sourceUrl": "https://www.gamesradar.com",
-      "sourceType": "publisher",
-      "publishedAt": "2026-12-28T17:24:38.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
       "category": "News",
       "riskFlag": false,
       "moneyAngle": "Brief the crew on what changed, what is official, and what content or training update should ship next."
